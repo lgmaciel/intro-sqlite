@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Novo Post</title>
+    <link rel="stylesheet" href="https://cdn.simplecss.org/simple.css">
+</head>
+<body>
+    <header>
+        <h1>Blog TI 26</h1>            
+        <nav>
+            <a href="index.php">Home</a>
+            <a href="novo-post.html">Novo Post</a>
+        </nav>
+    </header>
+    <h2>Novo Post</h2>
+    <form action="ctrl-novo-post.php" method="post">
+        <label>Título:</label>
+        <input name="posts_titulo"><!--No PHP recebemos como $_POST['posts_titulo']-->
+        <label>Autor:</label>
+        <input name="posts_autor"><!--No PHP recebemos como $_POST['posts_autor']-->
+        <label>Texto</label>
+        <textarea name="posts_texto"></textarea> <!--No PHP recebemos como $_POST['posts_text']-->
+        <input type="submit" value = "Postar">
+    </form>
+</body>
+</html>
