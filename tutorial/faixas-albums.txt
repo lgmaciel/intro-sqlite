@@ -1,0 +1,43 @@
+TrackId               Name               AlbumId              Title                     Name
+-------  ------------------------------  -------  -----------------------------  ------------------
+   2664  Time Is On My Side                  216  Hot Rocks, 1964-1971 (Disc 1)  The Rolling Stones
+   2665  Heart Of Stone                      216  Hot Rocks, 1964-1971 (Disc 1)  The Rolling Stones
+   2666  Play With Fire                      216  Hot Rocks, 1964-1971 (Disc 1)  The Rolling Stones
+   2667  Satisfaction                        216  Hot Rocks, 1964-1971 (Disc 1)  The Rolling Stones
+   2668  As Tears Go By                      216  Hot Rocks, 1964-1971 (Disc 1)  The Rolling Stones
+   2669  Get Off Of My Cloud                 216  Hot Rocks, 1964-1971 (Disc 1)  The Rolling Stones
+   2670  Mother's Little Helper              216  Hot Rocks, 1964-1971 (Disc 1)  The Rolling Stones
+   2671  19th Nervous Breakdown              216  Hot Rocks, 1964-1971 (Disc 1)  The Rolling Stones
+   2672  Paint It Black                      216  Hot Rocks, 1964-1971 (Disc 1)  The Rolling Stones
+   2673  Under My Thumb                      216  Hot Rocks, 1964-1971 (Disc 1)  The Rolling Stones
+   2674  Ruby Tuesday                        216  Hot Rocks, 1964-1971 (Disc 1)  The Rolling Stones
+   2675  Let's Spend The Night Together      216  Hot Rocks, 1964-1971 (Disc 1)  The Rolling Stones
+   2676  Intro                               217  No Security                    The Rolling Stones
+   2677  You Got Me Rocking                  217  No Security                    The Rolling Stones
+   2678  Gimmie Shelters                     217  No Security                    The Rolling Stones
+   2679  Flip The Switch                     217  No Security                    The Rolling Stones
+   2680  Memory Motel                        217  No Security                    The Rolling Stones
+   2681  Corinna                             217  No Security                    The Rolling Stones
+   2682  Saint Of Me                         217  No Security                    The Rolling Stones
+   2683  Wainting On A Friend                217  No Security                    The Rolling Stones
+   2684  Sister Morphine                     217  No Security                    The Rolling Stones
+   2685  Live With Me                        217  No Security                    The Rolling Stones
+   2686  Respectable                         217  No Security                    The Rolling Stones
+   2687  Thief In The Night                  217  No Security                    The Rolling Stones
+   2688  The Last Time                       217  No Security                    The Rolling Stones
+   2689  Out Of Control                      217  No Security                    The Rolling Stones
+   2690  Love Is Strong                      218  Voodoo Lounge                  The Rolling Stones
+   2691  You Got Me Rocking                  218  Voodoo Lounge                  The Rolling Stones
+   2692  Sparks Will Fly                     218  Voodoo Lounge                  The Rolling Stones
+   2693  The Worst                           218  Voodoo Lounge                  The Rolling Stones
+   2694  New Faces                           218  Voodoo Lounge                  The Rolling Stones
+   2695  Moon Is Up                          218  Voodoo Lounge                  The Rolling Stones
+   2696  Out Of Tears                        218  Voodoo Lounge                  The Rolling Stones
+   2697  I Go Wild                           218  Voodoo Lounge                  The Rolling Stones
+   2698  Brand New Car                       218  Voodoo Lounge                  The Rolling Stones
+   2699  Sweethearts Together                218  Voodoo Lounge                  The Rolling Stones
+   2700  Suck On The Jugular                 218  Voodoo Lounge                  The Rolling Stones
+   2701  Blinded By Rainbows                 218  Voodoo Lounge                  The Rolling Stones
+   2702  Baby Break It Down                  218  Voodoo Lounge                  The Rolling Stones
+   2703  Thru And Thru                       218  Voodoo Lounge                  The Rolling Stones
+   2704  Mean Disposition                    218  Voodoo Lounge                  The Rolling Stones

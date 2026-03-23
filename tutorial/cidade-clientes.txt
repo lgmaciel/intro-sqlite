@@ -1,0 +1,55 @@
+Cidades dos Clientes
+--------------------
+Amsterdam
+Bangalore
+Berlin
+Bordeaux
+Boston
+Brasília
+Brussels
+Budapest
+Buenos Aires
+Chicago
+Copenhagen
+Cupertino
+Delhi
+Dijon
+Dublin
+Edinburgh
+Edmonton
+Fort Worth
+Frankfurt
+Halifax
+Helsinki
+Lisbon
+London
+Lyon
+Madison
+Madrid
+Montréal
+Mountain View
+New York
+Orlando
+Oslo
+Ottawa
+Paris
+Porto
+Prague
+Redmond
+Reno
+Rio de Janeiro
+Rome
+Salt Lake City
+Santiago
+Sidney
+Stockholm
+Stuttgart
+São José dos Campos
+São Paulo
+Toronto
+Tucson
+Vancouver
+Vienne
+Warsaw
+Winnipeg
+Yellowknife

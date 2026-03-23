@@ -1,0 +1,8 @@
++---------+-----------------+
+|  nome   |      email      |
++---------+-----------------+
+| Amanda  | manda@email.com |
+| Bianca  | bibs@email.com  |
+| Cláudia | cacau@email.com |
+| Daniela | dani@email.com  |
++---------+-----------------+
