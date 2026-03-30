@@ -49,7 +49,10 @@ $result_set_posts = $conn->query($sql_dados_posts);
                 <tr>
                     <td>$autor</td>
                     <td>$titulo</td>
-                    <td><a href='ctrl-apagar-post.php?id=$id'>X</a></td>
+                    <td>
+                        <a href='ctrl-apagar-post.php?id=$id'>X</a>
+                        <a href='ctrl-editar-post.php?id=$id'>V</a>
+                    </td>
                 </tr>
                 ";
 
